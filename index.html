@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ORIENTA · Pitch final</title>
+  <meta name="description" content="Pitch de ORIENTA: orientación vocacional en 10 minutos, con mini-retos de materias reales y Aurelio Bot.">
+  <link rel="icon" type="image/svg+xml" href="img/aurelio/guino.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Rubik:wght@500;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/pitch.css">
+</head>
+<body>
+
+<div class="sky" aria-hidden="true">
+  <div class="cloud c1"></div><div class="cloud c2"></div><div class="cloud c3"></div>
+  <div class="cloud c4"></div><div class="cloud c5"></div><div class="cloud c6"></div>
+</div>
+
+<div class="viewport">
+<main class="deck" id="deck">
+
+  <!-- ===================== 0 · PORTADA ===================== -->
+  <section class="slide s-cover" data-bloque="Inicio">
+    <div class="cover-text">
+      <p class="kicker">Pitch final · Fe y Alegría · Jueves 10 de diciembre de 2026</p>
+      <h1 class="brand">ORIENTA</h1>
+      <p class="lead">Elige tu carrera <mark>probándola</mark>, no adivinando.</p>
+      <div class="chips">
+        <span class="chip">⚡ 10 minutos</span>
+        <span class="chip">🎯 Top 3 de carreras</span>
+        <span class="chip">🧪 Mini-reto de una materia real</span>
+        <span class="chip chip-aurelio">🤖 Aurelio Bot</span>
+      </div>
+      <ul class="team" id="team"></ul>
+      <p class="team-name">Equipo Developers CARF</p>
+    </div>
+    <figure class="aurelio aurelio-xl">
+      <div class="bubble">¡Hola! Soy <b>Aurelio</b>. Te ayudo a elegir carrera con datos reales.</div>
+      <img src="img/aurelio/bienvenido.webp" alt="Aurelio saluda con la mano">
+    </figure>
+  </section>
+
+  <!-- ===================== 1 · PROBLEMA ===================== -->
+  <section class="slide s-problema" data-bloque="Problema" data-tiempo="45">
+    <header class="slide-head">
+      <span class="tag">1 · Problema</span>
+      <h2>Miles de bachilleres eligen carrera <mark>a ciegas</mark></h2>
+    </header>
+    <div class="grid-problema">
+      <div class="big-stat">
+        <span class="num">30<small> de </small>40</span>
+        <p>bachilleres encuestados pidieron <b>probar una materia real</b> antes de decidir su carrera.</p>
+        <span class="source">Encuesta del equipo a 40 estudiantes de 3.º de Bachillerato, Quito, 2026</span>
+      </div>
+      <div class="pains">
+        <div class="pain"><span class="ico">📋</span><div><b>Test de 70 preguntas</b><p>Largo y genérico: no muestra cómo es la carrera.</p></div></div>
+        <div class="pain"><span class="ico">📄</span><div><b>Mallas en PDF</b><p>Nombres técnicos que un bachiller no entiende.</p></div></div>
+        <div class="pain pain-red"><span class="ico">🚪</span><div><b>Abandono en el primer año</b><p>Cada estudiante que deserta cuesta entre USD 1.500 y 2.500 (estimado del equipo).</p></div></div>
+      </div>
+    </div>
+    <blockquote class="quote" id="quote-problema" hidden></blockquote>
+    <figure class="aurelio aurelio-side">
+      <div class="bubble">¿Y si eliges mal y lo descubres en el primer semestre?</div>
+      <img src="img/aurelio/pregunta.webp" alt="Aurelio con un signo de pregunta">
+    </figure>
+  </section>
+
+  <!-- ===================== 2 · DEMO ===================== -->
+  <section class="slide s-demo" data-bloque="Demo" data-tiempo="90">
+    <header class="slide-head">
+      <span class="tag">2 · Demo</span>
+      <h2>Así funciona, en <mark>4 pasos</mark></h2>
+    </header>
+    <div class="phones">
+      <figure class="phone"><span class="step">1</span><div class="screen"><img src="img/capturas/02-test-fase1.webp" alt="Pregunta del test"></div><figcaption><b>Test corto</b>15 preguntas de sí o no</figcaption></figure>
+      <figure class="phone"><span class="step">2</span><div class="screen"><img src="img/capturas/04-resultados-top3.webp" alt="Top 3 de carreras"></div><figcaption><b>Top 3</b>Carreras con su afinidad</figcaption></figure>
+      <figure class="phone"><span class="step">3</span><div class="screen"><img src="img/capturas/05-mini-reto.webp" alt="Mini-reto de primer semestre"></div><figcaption><b>Mini-reto</b>Una materia real en 2 min</figcaption></figure>
+      <figure class="phone phone-star"><span class="step">4</span><div class="screen"><img src="img/capturas/06-aurelio.webp" alt="Chat con Aurelio Bot"></div><figcaption><b>Aurelio Bot</b>Costos, becas y materias con datos oficiales</figcaption></figure>
+    </div>
+    <div class="demo-actions">
+      <a class="btn btn-primary" id="lnk-app" target="_blank" rel="noopener">▶ Abrir la app en vivo</a>
+      <a class="btn btn-ghost" id="lnk-video" target="_blank" rel="noopener">🎬 Video de respaldo</a>
+      <img class="qr" src="img/qr-app.svg" alt="Código QR de la aplicación">
+    </div>
+  </section>
+
+  <!-- ===================== 3 · VALIDACIÓN ===================== -->
+  <section class="slide s-validacion" data-bloque="Validación" data-tiempo="75">
+    <header class="slide-head">
+      <span class="tag">3 · Validación</span>
+      <h2>Lo probamos con <mark>5 personas externas</mark></h2>
+    </header>
+    <div class="grid-valid">
+      <div class="card people">
+        <h3>Con quién probamos</h3>
+        <ul id="participantes"></ul>
+        <p class="mini">Antes: 32 de 40 bachilleres (80 %) dejaron su contacto tras ver el MVP.</p>
+      </div>
+      <div class="card sus">
+        <h3>Puntaje SUS</h3>
+        <div class="gauge"><span class="sus-num" id="sus-num">—</span><span class="sus-label" id="sus-label">Pendiente</span></div>
+        <div class="scale"><div class="bar"><span class="mark m68" title="Promedio 68"></span><span class="mark m80" title="Excelente 80"></span><span class="dot" id="sus-dot"></span></div>
+          <div class="scale-lbl"><span>0</span><span>68 promedio</span><span>80 excelente</span><span>100</span></div></div>
+      </div>
+      <div class="card finding">
+        <h3>Hallazgo</h3>
+        <p class="find" id="hallazgo"></p>
+        <p class="find-quote" id="hallazgo-frase"></p>
+      </div>
+      <div class="card change">
+        <h3>Cambio que hicimos</h3>
+        <p id="cambio"></p>
+        <div class="before-after" id="antes-despues"></div>
+      </div>
+    </div>
+    <figure class="aurelio aurelio-corner"><img src="img/aurelio/entusiasmado-brazos-arriba.webp" alt="Aurelio celebra"></figure>
+  </section>
+
+  <!-- ===================== 4 · NEGOCIO ===================== -->
+  <section class="slide s-negocio" data-bloque="Negocio" data-tiempo="60">
+    <header class="slide-head">
+      <span class="tag">4 · Negocio</span>
+      <h2>Gratis para el estudiante. <mark>Paga la universidad.</mark></h2>
+    </header>
+    <div class="flow">
+      <div class="node"><span class="ico">🎓</span><b>Aspirante</b><p>Usa Orienta gratis</p></div>
+      <div class="arrow">→</div>
+      <div class="node node-main"><span class="ico">🧭</span><b>ORIENTA</b><p>Orienta y entrega prospectos informados</p></div>
+      <div class="arrow">→</div>
+      <div class="node node-pay"><span class="ico">🏛️</span><b>Admisiones</b><p>Paga <strong>USD 1</strong> por aspirante al mes</p></div>
+    </div>
+    <div class="kpis">
+      <div class="kpi kpi-hero"><span class="k-num">206</span><span class="k-lbl">aspirantes al mes para el <b>punto de equilibrio</b></span></div>
+      <div class="kpi"><span class="k-num">USD 205,60</span><span class="k-lbl">costos fijos al mes en producción<br><small>Hoy: USD 0 en planes gratuitos</small></span></div>
+      <div class="kpi"><span class="k-num">USD 9.139</span><span class="k-lbl">VAN a 3 años (15 %), contando nuestras horas</span></div>
+      <div class="kpi"><span class="k-num">161 %</span><span class="k-lbl">TIR contando nuestras horas</span></div>
+    </div>
+    <svg class="be-chart" viewBox="0 0 520 250" aria-label="Gráfico del punto de equilibrio">
+      <line x1="40" y1="210" x2="500" y2="210" class="axis"/><line x1="40" y1="20" x2="40" y2="210" class="axis"/>
+      <!-- costo total ~ 206 constante; ingresos 0..400 -->
+      <line x1="40" y1="112" x2="500" y2="112" class="cost"/>
+      <line x1="40" y1="210" x2="500" y2="20" class="rev"/>
+      <circle cx="277" cy="112" r="9" class="be-dot"/>
+      <text x="290" y="100" class="be-txt">206 aspirantes</text>
+      <text x="440" y="132" class="lbl-cost">Costos</text>
+      <text x="420" y="40" class="lbl-rev">Ingresos</text>
+      <text x="40" y="235" class="ax-txt">0</text><text x="470" y="235" class="ax-txt">400</text>
+    </svg>
+    <figure class="aurelio aurelio-corner"><img src="img/aurelio/presenta-dashboard.webp" alt="Aurelio presenta un gráfico"></figure>
+  </section>
+
+  <!-- ===================== 5 · PRÓXIMO PASO ===================== -->
+  <section class="slide s-proximo" data-bloque="Próximo paso" data-tiempo="30">
+    <header class="slide-head">
+      <span class="tag">5 · Próximo paso</span>
+      <h2>Con <mark>3 meses más</mark>, Orienta llega a sus aulas</h2>
+    </header>
+    <ol class="timeline" id="timeline"></ol>
+    <div class="ask">
+      <h3>Lo que pedimos a Fe y Alegría</h3>
+      <ul id="pedimos"></ul>
+    </div>
+    <figure class="aurelio aurelio-side"><img src="img/aurelio/escucha-activa.svg" alt="Aurelio conversa con una estudiante"></figure>
+  </section>
+
+  <!-- ===================== 6 · CIERRE ===================== -->
+  <section class="slide s-cierre" data-bloque="Cierre">
+    <div class="thanks">
+      <h2 class="brand">¡Gracias!</h2>
+      <p class="lead">Pruébalo ahora: escanea el código.</p>
+      <div class="links">
+        <img class="qr qr-big" src="img/qr-app.svg" alt="Código QR de la aplicación">
+        <ul>
+          <li><span>App</span><a id="lnk-app2" target="_blank" rel="noopener"></a></li>
+          <li><span>Video</span><a id="lnk-video2" target="_blank" rel="noopener"></a></li>
+          <li><span>Código</span><a id="lnk-repo" target="_blank" rel="noopener"></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="credits">
+      <p class="credit-main">«Proyecto académico de Emprendimiento Tecnológico (NRC 2667), PUCE, 2026. No es un producto oficial de la PUCE.»</p>
+      <dl>
+        <div><dt>Profesor tutor</dt><dd>Ing. Francisco Rodríguez, MsC.</dd></div>
+        <div><dt>Datos personales</dt><dd>El test es anónimo y queda en el navegador del estudiante. El contacto solo se guarda con su consentimiento y puede borrarse (Ley Orgánica de Protección de Datos Personales, 2021).</dd></div>
+        <div><dt>Business Model Canvas</dt><dd id="lnk-bmc">Adjunto en la entrega</dd></div>
+        <div><dt>Plan financiero</dt><dd id="lnk-fin">Excel con costos, precio, punto de equilibrio, VAN y TIR</dd></div>
+      </dl>
+    </div>
+    <figure class="aurelio aurelio-corner"><img src="img/aurelio/guino.svg" alt="Aurelio guiña un ojo"></figure>
+  </section>
+
+  <!-- ===================== RESPALDO · PREGUNTAS ===================== -->
+  <section class="slide s-faq" data-bloque="Respaldo">
+    <header class="slide-head">
+      <span class="tag tag-soft">Respaldo para las preguntas</span>
+      <h2>Si nos preguntan…</h2>
+    </header>
+    <div class="faq">
+      <div class="q"><b>¿Cómo cuidan los datos de menores de edad?</b><p>El test no pide nombre: las respuestas quedan en el celular del estudiante. El contacto es opcional, con casilla de consentimiento desmarcada, y se puede borrar.</p></div>
+      <div class="q"><b>¿Qué pasa si la IA se equivoca?</b><p>Aurelio responde primero con datos oficiales cargados por el equipo; la IA solo redacta. Las preguntas fuera de tema se filtran sin gastar consultas.</p></div>
+      <div class="q"><b>¿Cuánto cuesta cada consulta a Aurelio?</b><p>USD 0,0004 por consulta (Groq, Llama 3.3 70B): menos de USD 0,002 por estudiante al mes. Tope de gasto: USD 15 al mes.</p></div>
+      <div class="q"><b>¿Quién lo mantiene cuando nos graduemos?</b><p>Todo queda en cuentas de Fe y Alegría, con código abierto (MIT), README con instalación y manual para el técnico.</p></div>
+    </div>
+    <figure class="aurelio aurelio-corner"><img src="img/aurelio/pensante.svg" alt="Aurelio pensativo"></figure>
+  </section>
+
+</main>
+</div>
+
+<!-- Barra de progreso por bloques y controles -->
+<nav class="hud" aria-label="Navegación del pitch">
+  <div class="brand-mini">ORIENTA</div>
+  <ol class="blocks" id="blocks"></ol>
+  <div class="controls">
+    <button id="btn-timer" title="Cronómetro (T)">⏱ <span id="timer">0:00</span></button>
+    <button id="btn-prev" title="Anterior (←)">‹</button>
+    <span id="counter">1 / 8</span>
+    <button id="btn-next" title="Siguiente (→)">›</button>
+    <button id="btn-full" title="Pantalla completa (F)">⛶</button>
+  </div>
+</nav>
+
+<script src="js/datos.js"></script>
+<script src="js/pitch.js"></script>
+</body>
+</html>
