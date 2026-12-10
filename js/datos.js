@@ -42,14 +42,14 @@ window.PITCH = {
   // Bloque 5 · Próximo paso (confirmar con el equipo)
   proximo: {
     meses: [
-      { mes: "Mes 1", titulo: "Pulir", texto: "Malla y mini-reto visibles en cada tarjeta del Top 3, y Aurelio con memoria de la conversación." },
-      { mes: "Mes 2", titulo: "Piloto", texto: "Orienta con los estudiantes de 3.º de Bachillerato de Fe y Alegría, midiendo su seguridad antes y después." },
-      { mes: "Mes 3", titulo: "Escalar", texto: "Convenio con la universidad que paga y entrega del sistema al técnico de Fe y Alegría." }
+      { mes: "Meses 1 a 3", titulo: "Plan gratuito", texto: "Fe y Alegría sigue usando Orienta sin costo: hoy funciona con USD 0 en planes gratuitos." },
+      { mes: "En análisis", titulo: "Convenio con la PUCE", texto: "Estamos investigando un convenio para sostener estos 3 meses de desarrollo que quedan." },
+      { mes: "Próximo año", titulo: "Financiamiento PUCE", texto: "Que Orienta entre en la línea base de financiamiento de la PUCE para seguir desarrollándose." }
     ],
     pedimos: [
-      "Un docente enlace en 3.º de Bachillerato",
-      "Una hora de laboratorio con sus estudiantes",
-      "Permiso para medir su seguridad antes y después del test"
+      "Los requisitos salieron de lo que nos pidió Fe y Alegría",
+      "Código en GitHub con manual y base de datos documentada",
+      "Tecnologías comunes: HTML, JavaScript y Supabase"
     ]
   },
 
