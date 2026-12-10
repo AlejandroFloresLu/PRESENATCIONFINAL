@@ -7,7 +7,7 @@ window.PITCH = {
   enlaces: {
     app: "https://emprendimiento-mvp.onrender.com",
     video: "https://www.youtube.com/watch?v=t7AE_z4LNlQ",
-    repo: "https://github.com/LizzuDev/emprendimiento-mvp"
+    repo: "https://github.com/orienta-ovp-puce/emprendimiento-mvp"
   },
 
   equipo: [
@@ -26,12 +26,15 @@ window.PITCH = {
   // Bloque 3 · Validación con las cinco personas externas
   validacion: {
     participantes: [
-      // { perfil: "Docente", detalle: "Docente de Arquitectura", sus: 85 },
-      null, null, null, null, null
+      { perfil: "Estudiante", detalle: "3.º de Bachillerato", sus: 97.5 },
+      { perfil: "Estudiante", detalle: "3.º de Bachillerato", sus: 95 },
+      { perfil: "Estudiante", detalle: "3.º de Bachillerato", sus: 72.5 },
+      { perfil: "Estudiante", detalle: "1.er semestre universitario", sus: 77.5 },
+      { perfil: "Estudiante", detalle: "1.er semestre universitario", sus: 77.5 }
     ],
-    hallazgo: null,       // ej.: "4 de 5 no encontraron la malla en los resultados"
+    hallazgo: "3 de 5 tuvieron dificultad para encontrar el botón de Aurelio Bot en el celular",
     fraseHallazgo: null,  // frase textual del participante
-    cambio: null,         // ej.: "Botón de malla y mini-reto dentro de cada tarjeta del Top 3"
+    cambio: "Aurelio Bot pasó de estar dentro de una lista a ser una burbuja desplegable con colores que contrastan con el fondo, y el botón «Hacer test vocacional» ahora tiene animación.",
     imgAntes: null,       // ej.: "img/cambio-antes.webp"
     imgDespues: null      // ej.: "img/cambio-despues.webp"
   },
